@@ -1,7 +1,23 @@
-# All these file are we made. We just learning programming, so don't hate please. All the file's can run in terminal. How to use:
-## Download the game you like and run this command:
-```bash
-/usr/bin/python /FILE_LOCATION/GAME_NAME.py
+# Games by Botond and Bence
+
+Small terminal games we wrote while learning Python. The texts in the games are in Hungarian.
+
+| File | Game |
+|---|---|
+| `akasztófa.py` | Hangman |
+| `blackjack.py` | Blackjack against the dealer |
+| `dobókocka.py`, `dobókocka v2.py` | Dice roller |
+| `kő-papír-olló.py` | Rock, paper, scissors |
+| `magic8.py` | Magic 8-ball |
+| `szerencsekerék.py` | Wheel of fortune |
+| `barinő.py` | A joke name picker |
+| `fun malware.py` | A harmless prank: opens Notepad with a message (Windows) |
+| `tic tac toe.html` | Tic-tac-toe in the browser |
+
+## Run
+
+```sh
+python3 "akasztófa.py"
 ```
 
-- coming soon.. 
+Every game uses only the Python standard library. We are beginners, so be kind.
